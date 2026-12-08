@@ -1,0 +1,38 @@
+public class Algoritma3 { 
+     public static void main(String[]args) {	
+// köşegen şekilde olan yıldız çizimi
+		
+		/*Scanner input = new Scanner(System.in);
+		System.out.println("n değerini giriniz:");
+		int n = input.nextInt();
+		
+		for ( int sayac = 0; sayac < n; sayac++) {
+			for ( int bosluk = 0; bosluk < sayac; bosluk++) {
+				System.out.print(" ");
+			}
+		        System.out.println("*");
+// İstenilen değer kadar fibonacci dizisini yazdıran program
+Scanner input = new Scanner(System.in);
+		System.out.println("sayıyı giriniz:");
+		int a = input.nextInt();
+		int x0 = 0;
+		int x1= 1;
+		 String text = x0 + "," + x1 + ",";
+		 for ( int i = 3; i <= a; i++)// ilk iki sayı verildiği için 3 ten başlatıyoruz
+			 { 
+			 text += (x0 + x1)+",";
+			 int temp = x0; // temp burada ara değişken.
+			 x0 = x1;
+			 x1 = temp+x1;
+	 	 }
+	      System.out.println(" fibonacci dizisi sonucu:" + text);	
+
+
+
+
+
+
+
+
+}
+}
